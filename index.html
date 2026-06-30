@@ -1,0 +1,617 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>不動產糾紛實例解析——「借名登記」問大師法律講堂</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            /* 問大師 淺色尊榮米色風 */
+            --wd-bg-main: #f9f6f0;        /* 溫潤高雅米色背景 */
+            --wd-bg-card: #ffffff;        /* 純白卡片 */
+            --wd-bg-card-sub: #f3ede2;    /* 質感淡米高亮區 */
+            --wd-gold: #c5a059;           /* 問大師尊榮暖金 */
+            --wd-gold-dark: #8c6f37;      /* 深暖金 (文字與強調用) */
+            --wd-brown-dark: #2a201c;     /* 墨棕色主文字 */
+            --wd-text-muted: #6e645e;     /* 溫和次要文字 */
+            --wd-danger: #c0392b;         /* 典雅紅警示 */
+            --wd-border: rgba(197, 160, 89, 0.35); /* 柔和暖金邊框 */
+            --wd-shadow: 0 8px 24px rgba(42, 32, 28, 0.06);
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Noto Sans TC', sans-serif;
+            background-color: var(--wd-bg-main);
+            color: var(--wd-brown-dark);
+            font-size: 21px; /* 舒心清晰大字體 */
+            line-height: 1.95;
+            padding-bottom: 80px;
+        }
+
+        /* Container */
+        .container {
+            max-width: 1150px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        /* Header / Hero */
+        header {
+            background: linear-gradient(135deg, #2a201c 0%, #3d2f29 100%);
+            border-bottom: 4px solid var(--wd-gold);
+            padding: 45px 0 35px 0;
+            color: #ffffff;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+        }
+
+        .header-meta {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            font-size: 1.1rem;
+            color: #e6c88b;
+            margin-bottom: 18px;
+            border-bottom: 1px solid rgba(230, 200, 139, 0.3);
+            padding-bottom: 14px;
+        }
+
+        .main-title {
+            font-size: 3rem; /* 48px 大標題 */
+            font-weight: 900;
+            letter-spacing: 1.5px;
+            color: #fcf9f2;
+            margin-bottom: 12px;
+            text-shadow: 0 2px 4px rgba(0,0,0,0.3);
+        }
+
+        .subtitle {
+            font-size: 1.3rem;
+            color: #d6ceb8;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        /* Navigation Tabs */
+        .nav-tabs {
+            display: flex;
+            gap: 14px;
+            margin: 35px 0 25px 0;
+            overflow-x: auto;
+            padding-bottom: 12px;
+        }
+
+        .tab-btn {
+            background: var(--wd-bg-card);
+            border: 2px solid var(--wd-border);
+            color: var(--wd-brown-dark);
+            padding: 16px 28px;
+            border-radius: 14px;
+            cursor: pointer;
+            font-size: 1.25rem;
+            font-weight: 700;
+            transition: all 0.3s ease;
+            white-space: nowrap;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.03);
+        }
+
+        .tab-btn:hover {
+            background: var(--wd-bg-card-sub);
+            color: var(--wd-gold-dark);
+            border-color: var(--wd-gold);
+        }
+
+        .tab-btn.active {
+            background: linear-gradient(135deg, #c5a059 0%, #a37d36 100%);
+            color: #ffffff;
+            border-color: var(--wd-gold-dark);
+            box-shadow: 0 6px 18px rgba(197, 160, 89, 0.35);
+            transform: translateY(-2px);
+        }
+
+        /* Content Sections */
+        .tab-content {
+            display: none;
+            animation: fadeIn 0.4s ease forwards;
+        }
+
+        .tab-content.active {
+            display: block;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(12px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* Card System */
+        .card {
+            background: var(--wd-bg-card);
+            border: 1px solid var(--wd-border);
+            border-radius: 20px;
+            padding: 38px;
+            margin-bottom: 30px;
+            box-shadow: var(--wd-shadow);
+        }
+
+        .card-header {
+            display: flex;
+            align-items: center;
+            gap: 18px;
+            margin-bottom: 24px;
+            border-bottom: 2px solid var(--wd-bg-main);
+            padding-bottom: 18px;
+        }
+
+        .card-icon {
+            width: 55px;
+            height: 55px;
+            background: rgba(197, 160, 89, 0.12);
+            color: var(--wd-gold-dark);
+            border: 2px solid var(--wd-gold);
+            border-radius: 14px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.8rem;
+        }
+
+        .card-title {
+            font-size: 2rem; /* 32px 卡片標題 */
+            color: var(--wd-brown-dark);
+            font-weight: 700;
+        }
+
+        /* Highlight Text Box */
+        .highlight-box {
+            background: var(--wd-bg-card-sub);
+            border-left: 6px solid var(--wd-gold);
+            padding: 25px;
+            border-radius: 0 16px 16px 0;
+            margin: 24px 0;
+            font-size: 1.3rem;
+            color: var(--wd-brown-dark);
+        }
+
+        .risk-box {
+            background: rgba(192, 57, 43, 0.06);
+            border-left: 6px solid var(--wd-danger);
+            padding: 25px;
+            border-radius: 0 16px 16px 0;
+            margin: 24px 0;
+        }
+
+        /* Grid Layout */
+        .grid-2 {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 24px;
+            margin-top: 24px;
+        }
+
+        .feature-item {
+            background: #faf7f2;
+            border: 1px solid var(--wd-border);
+            padding: 24px;
+            border-radius: 16px;
+            font-size: 1.2rem;
+            transition: all 0.3s ease;
+        }
+
+        .feature-item:hover {
+            border-color: var(--wd-gold-dark);
+            background: #f4efe4;
+        }
+
+        .feature-item i {
+            color: var(--wd-gold-dark);
+            margin-right: 10px;
+        }
+
+        /* Diagram Section */
+        .diagram-container {
+            background: #faf6ef;
+            border: 2px solid var(--wd-border);
+            border-radius: 20px;
+            padding: 40px 20px;
+            margin: 25px 0;
+            text-align: center;
+        }
+
+        .diagram-flow {
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 24px;
+            margin: 35px 0;
+        }
+
+        .diagram-node {
+            background: var(--wd-bg-card);
+            border: 3px solid var(--wd-gold);
+            border-radius: 16px;
+            padding: 24px 30px;
+            min-width: 220px;
+            box-shadow: 0 6px 16px rgba(0,0,0,0.04);
+        }
+
+        .diagram-node .node-title {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--wd-brown-dark);
+        }
+
+        .diagram-node .node-desc {
+            font-size: 1.1rem;
+            color: var(--wd-text-muted);
+            margin-top: 6px;
+        }
+
+        .diagram-arrow {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            color: var(--wd-gold-dark);
+            font-weight: bold;
+            font-size: 1.2rem;
+        }
+
+        .diagram-arrow i {
+            font-size: 2rem;
+            margin: 8px 0;
+        }
+
+        /* Verbatim Section */
+        .verbatim-section {
+            background: var(--wd-bg-card);
+            border: 2px solid var(--wd-gold);
+            border-radius: 20px;
+            padding: 38px;
+            box-shadow: var(--wd-shadow);
+        }
+
+        .verbatim-title {
+            font-size: 1.8rem;
+            color: var(--wd-brown-dark);
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 20px;
+            font-weight: bold;
+        }
+
+        .verbatim-block {
+            background: #faf7f0;
+            padding: 30px;
+            border-radius: 14px;
+            font-family: inherit;
+            white-space: pre-wrap;
+            color: var(--wd-brown-dark);
+            border: 1px dashed var(--wd-gold);
+            line-height: 2.0;
+            font-size: 1.25rem;
+        }
+
+        .copy-btn {
+            background: linear-gradient(135deg, #c5a059 0%, #9e7d3b 100%);
+            color: #ffffff;
+            border: none;
+            padding: 16px 32px;
+            border-radius: 12px;
+            font-size: 1.25rem;
+            font-weight: bold;
+            cursor: pointer;
+            margin-bottom: 24px;
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            box-shadow: 0 4px 15px rgba(197, 160, 89, 0.3);
+            transition: all 0.3s ease;
+        }
+
+        .copy-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(197, 160, 89, 0.45);
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 40px 0;
+            color: var(--wd-text-muted);
+            font-size: 1.1rem;
+            border-top: 1px solid var(--wd-border);
+            margin-top: 60px;
+        }
+
+        .badge {
+            background: #e6c88b;
+            color: #2a201c;
+            font-size: 1rem;
+            font-weight: bold;
+            padding: 4px 12px;
+            border-radius: 6px;
+            margin-left: 10px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="container">
+        <div class="header-meta">
+            <div>
+                <i class="fa-solid fa-building-columns"></i>
+                <span>臺北市政府地政局 Department of Land Administration, Taipei City Government</span>
+            </div>
+            <div>
+                <i class="fa-regular fa-calendar-days"></i>
+                <span>中華民國106年12月13日 星期三</span>
+            </div>
+        </div>
+        <h1 class="main-title">不動產糾紛實例解析——「借名登記」</h1>
+        <div class="subtitle">
+            <i class="fa-solid fa-scale-balanced"></i>
+            <span>問大師家族辦公室 法律解析與教學指南</span>
+            <span class="badge">顏碧志律師編輯</span>
+        </div>
+    </div>
+</header>
+
+<div class="container">
+    <!-- Navigation Tabs (依指定順序排列) -->
+    <div class="nav-tabs">
+        <!-- 1. 全文對照複製 -->
+        <button class="tab-btn active" onclick="switchTab('tab-verbatim', this)">
+            <i class="fa-solid fa-file-lines"></i> 全文對照複製
+        </button>
+        <!-- 2. 實務流程圖解 -->
+        <button class="tab-btn" onclick="switchTab('tab-diagram', this)">
+            <i class="fa-solid fa-diagram-project"></i> 實務流程圖解
+        </button>
+        <!-- 3. 一、借名登記概念 -->
+        <button class="tab-btn" onclick="switchTab('tab1', this)">
+            <i class="fa-solid fa-lightbulb"></i> 一、借名登記概念
+        </button>
+        <!-- 4. 二、民事法律關係 -->
+        <button class="tab-btn" onclick="switchTab('tab2', this)">
+            <i class="fa-solid fa-gavel"></i> 二、民事法律關係
+        </button>
+        <!-- 5. 三、刑事責任分析 -->
+        <button class="tab-btn" onclick="switchTab('tab3', this)">
+            <i class="fa-solid fa-handcuffs"></i> 三、刑事責任分析
+        </button>
+    </div>
+
+    <!-- 1. TAB: 全文對照複製 -->
+    <div id="tab-verbatim" class="tab-content active">
+        <div class="verbatim-section">
+            <div class="verbatim-title">
+                <i class="fa-solid fa-copy" style="color: var(--wd-gold-dark);"></i>
+                <span>完整文字對照專區</span>
+            </div>
+            <button class="copy-btn" onclick="copyVerbatim()">
+                <i class="fa-solid fa-clone"></i> 一鍵複製全部文字
+            </button>
+            <div class="verbatim-block" id="fullText">臺北市政府地政局 Department of Land Administration, Taipei City Government
+中華民國106年12月13日 星期三
+不動產糾紛實例解析——「借名登記」
+
+借名登記之概念
+所謂「借名登記」，依最高法院判決之定義，係指「當事人約定一方將自己之財產以他方名義登記，而仍由自己管理、使用、處分，他方允就該財產為出名登記之契約」。借名登記之原因在台灣非常常見，為規避法律上資格限制（例如農地、原住民保留地、國宅、軍眷宅）、有為規避稅捐（例如地價稅累進稅率）、躲避債務、債信（例如為取得較低利息、增加借貸金額）、基於夫妻或父母子女情誼、單純隱匿財産（例如避免朋友借錢、公務員身份）、宗教寺廟廟產登記於自然人名下、為共同出資投資等等，原因不一而足。
+借名登記之前，一般人可能從未考慮過：借名登記的約定是否有效？你有沒有可能出名的親友翻臉不認人，反過來侵占財產？出名的親友在外欠錢，導致財產被查封？出名的親友偷偷把財產賣掉了？借名登記久了，財產要不回來？自身其實可能已經構成犯罪了？等等問題。
+
+借名登記民事法律關係
+最高法院現對「借名登記」契約，若不違反強制規定而構成脫法行為，例如原住民保留地開發管理辦法第18條第1項非原住民不得承受原住民保留地的規定，原則上認定借名登記契約的有效性，屬於民法債編所未規定之「無名契約」，類推適用民法「委任」之規定。
+然而，將自己的財產借名登記將承受許多風險。首先，依法院實務，若產生爭議，借名人必須提出資金、權狀等證據，證明為實際所有權人，若無法舉證，即有敗訴無法請求返還之風險。其次，出名人亦即不動產登記名義人若出售該不動產等，依最高法院106年度第3次民庭會議決議，即便第三買受人惡意明知有借名登記之情形，借名人亦僅得向出名人請求損害賠償及追究其刑事上背信責任，不得請求第三買受人返還該不動產。再者，若該登記名義人在外欠債受執行，借名人亦即實際所有權人亦不得以借名登記為由對抗執行。
+
+借名登記相關刑事責任
+如前所述，出名人未經借名人同意出售所借名的不動產時，實務上雖認為不構成侵占，但仍構成刑法第342條之背信罪。而另觀察實務上判決，若是由借名人直接移轉予出名人，謄本上之登記原因係登記「買賣」或「贈與」，然實質上並無買賣或贈與之事實，而涉及使公務員登載不實面臨刑責之問題。因此，從事借名登記行為應審慎為之，更多相關層面及內容歡迎至本局官網地政講堂下載課程回顧。
+（顏碧志律師編輯）
+
+圖解文字：
+出賣人
+買買（民法§345）
+買受人（借名人）
+移轉登記（民法§758）
+登記名義人（出名人）</div>
+        </div>
+    </div>
+
+    <!-- 2. TAB: 實務流程圖解 -->
+    <div id="tab-diagram" class="tab-content">
+        <div class="card">
+            <div class="card-header">
+                <div class="card-icon"><i class="fa-solid fa-diagram-project"></i></div>
+                <div class="card-title">不動產移轉與借名登記關係圖解</div>
+            </div>
+            
+            <div class="diagram-container">
+                <div class="diagram-flow">
+                    <div class="diagram-node">
+                        <i class="fa-solid fa-user-tie" style="font-size: 2.5rem; color: var(--wd-gold-dark); margin-bottom: 10px;"></i>
+                        <div class="node-title">出賣人</div>
+                    </div>
+
+                    <div class="diagram-arrow">
+                        <span>買賣</span>
+                        <span style="font-size: 1rem; color: var(--wd-text-muted);">(民法§345)</span>
+                        <i class="fa-solid fa-arrow-right-long"></i>
+                    </div>
+
+                    <div class="diagram-node">
+                        <i class="fa-solid fa-user-gear" style="font-size: 2.5rem; color: var(--wd-gold-dark); margin-bottom: 10px;"></i>
+                        <div class="node-title">買受人</div>
+                        <div class="node-desc">（借名人）</div>
+                    </div>
+                </div>
+
+                <div style="margin: 25px 0; color: var(--wd-gold-dark); font-weight: bold; font-size: 1.4rem;">
+                    <i class="fa-solid fa-arrow-down-long" style="font-size: 2.2rem;"></i>
+                    <div style="margin-top: 8px;">移轉登記 (民法§758)</div>
+                </div>
+
+                <div class="diagram-flow" style="justify-content: center;">
+                    <div class="diagram-node" style="border-color: var(--wd-danger);">
+                        <i class="fa-solid fa-user-check" style="font-size: 2.5rem; color: var(--wd-danger); margin-bottom: 10px;"></i>
+                        <div class="node-title" style="color: var(--wd-danger);">登記名義人</div>
+                        <div class="node-desc">（出名人）</div>
+                    </div>
+                </div>
+            </div>
+            
+            <p style="text-align: center; color: var(--wd-text-muted); font-size: 1.1rem; margin-top: 15px;">
+                註：民法 §345 為買賣契約成立條文；民法 §758 為不動產物權依登記生效條文。
+            </p>
+        </div>
+    </div>
+
+    <!-- 3. TAB: 一、借名登記概念 -->
+    <div id="tab1" class="tab-content">
+        <div class="card">
+            <div class="card-header">
+                <div class="card-icon"><i class="fa-solid fa-book-bookmark"></i></div>
+                <div class="card-title">最高法院定義與法律概念</div>
+            </div>
+            <div class="highlight-box">
+                <strong>所謂「借名登記」：</strong><br>
+                依最高法院判決之定義，係指「當事人約定一方將自己之財產以他方名義登記，而仍由自己管理、使用、處分，他方允就該財產為出名登記之契約」。
+            </div>
+
+            <h3 style="color: var(--wd-brown-dark); margin-top: 30px; font-size: 1.6rem;"><i class="fa-solid fa-list-check" style="color: var(--wd-gold-dark);"></i> 台灣常見之借名登記原因</h3>
+            <p style="color: var(--wd-text-muted); margin-bottom: 20px;">借名登記之原因在台灣非常常見，原因不一而足：</p>
+            
+            <div class="grid-2">
+                <div class="feature-item"><i class="fa-solid fa-shield-halved"></i> 規避法律上資格限制（例如農地、原住民保留地、國宅、軍眷宅）</div>
+                <div class="feature-item"><i class="fa-solid fa-coins"></i> 有為規避稅捐（例如地價稅累進稅率）</div>
+                <div class="feature-item"><i class="fa-solid fa-file-invoice-dollar"></i> 躲避債務、債信（例如為取得較低利息、增加借貸金額）</div>
+                <div class="feature-item"><i class="fa-solid fa-heart"></i> 基於夫妻或父母子女情誼</div>
+                <div class="feature-item"><i class="fa-solid fa-user-slash"></i> 單純隱匿財產（例如避免朋友借錢、公務員身份）</div>
+                <div class="feature-item"><i class="fa-solid fa-place-of-worship"></i> 宗教寺廟廟產登記於自然人名下</div>
+                <div class="feature-item"><i class="fa-solid fa-handshake"></i> 為共同出資投資等等</div>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="card-header">
+                <div class="card-icon" style="background: rgba(192, 57, 43, 0.1); color: var(--wd-danger); border-color: var(--wd-danger);"><i class="fa-solid fa-circle-question"></i></div>
+                <div class="card-title">借名登記前，你必須思考的關鍵問題</div>
+            </div>
+            <p style="color: var(--wd-text-muted);">借名登記之前，一般人可能從未考慮過以下關鍵風險與疑問：</p>
+            
+            <div class="risk-box">
+                <ul style="list-style-type: none; padding-left: 0;">
+                    <li style="margin-bottom: 14px;"><i class="fa-solid fa-triangle-exclamation" style="color: var(--wd-danger); margin-right: 10px;"></i> 借名登記的約定是否有效？</li>
+                    <li style="margin-bottom: 14px;"><i class="fa-solid fa-triangle-exclamation" style="color: var(--wd-danger); margin-right: 10px;"></i> 你有沒有可能出名的親友翻臉不認人，反過來侵占財產？</li>
+                    <li style="margin-bottom: 14px;"><i class="fa-solid fa-triangle-exclamation" style="color: var(--wd-danger); margin-right: 10px;"></i> 出名的親友在外欠錢，導致財產被查封？</li>
+                    <li style="margin-bottom: 14px;"><i class="fa-solid fa-triangle-exclamation" style="color: var(--wd-danger); margin-right: 10px;"></i> 出名的親友偷偷把財產賣掉了？</li>
+                    <li style="margin-bottom: 14px;"><i class="fa-solid fa-triangle-exclamation" style="color: var(--wd-danger); margin-right: 10px;"></i> 借名登記久了，財產要不回來？</li>
+                    <li style="margin-bottom: 14px;"><i class="fa-solid fa-triangle-exclamation" style="color: var(--wd-danger); margin-right: 10px;"></i> 自身其實可能已經構成犯罪了？等等問題。</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <!-- 4. TAB: 二、民事法律關係 -->
+    <div id="tab2" class="tab-content">
+        <div class="card">
+            <div class="card-header">
+                <div class="card-icon"><i class="fa-solid fa-file-contract"></i></div>
+                <div class="card-title">契約有效性與無名契約性質</div>
+            </div>
+            <p>最高法院現對「借名登記」契約，若不違反強制規定而構成脫法行為，例如原住民保留地開發管理辦法第18條第1項非原住民不得承受原住民保留地的規定，原則上認定借名登記契約的有效性，屬於民法債編所未規定之「<strong style="color: var(--wd-gold-dark);">無名契約</strong>」，類推適用民法「<strong style="color: var(--wd-gold-dark);">委任</strong>」之規定。</p>
+        </div>
+
+        <div class="card">
+            <div class="card-header">
+                <div class="card-icon" style="background: rgba(192, 57, 43, 0.1); color: var(--wd-danger); border-color: var(--wd-danger);"><i class="fa-solid fa-shield-cat"></i></div>
+                <div class="card-title">借名登記承受之三大實務風險</div>
+            </div>
+            <p style="color: var(--wd-text-muted); margin-bottom: 24px;">然而，將自己的財產借名登記將承受許多風險：</p>
+
+            <div class="feature-item" style="margin-bottom: 20px; border-left: 6px solid var(--wd-gold-dark);">
+                <h4 style="color: var(--wd-gold-dark); font-size: 1.4rem; margin-bottom: 8px;"><i class="fa-solid fa-1"></i> 舉證困難風險</h4>
+                <p>依法院實務，若產生爭議，借名人必須提出資金、權狀等證據，證明為實際所有權人，若無法舉證，即有敗訴無法請求返還之風險。</p>
+            </div>
+
+            <div class="feature-item" style="margin-bottom: 20px; border-left: 6px solid var(--wd-danger);">
+                <h4 style="color: var(--wd-danger); font-size: 1.4rem; margin-bottom: 8px;"><i class="fa-solid fa-2"></i> 出名人擅自出售風險（最高法院106年度第3次民庭會議決議）</h4>
+                <p>出名人亦即不動產登記名義人若出售該不動產等，依最高法院106年度第3次民庭會議決議，即便第三買受人惡意明知有借名登記之情形，借名人亦僅得向出名人請求損害賠償及追究其刑事上背信責任，不得請求第三買受人返還該不動產。</p>
+            </div>
+
+            <div class="feature-item" style="border-left: 6px solid #8e44ad;">
+                <h4 style="color: #8e44ad; font-size: 1.4rem; margin-bottom: 8px;"><i class="fa-solid fa-3"></i> 債務查封執行風險</h4>
+                <p>若該登記名義人在外欠債受執行，借名人亦即實際所有權人亦不得以借名登記為由對抗執行。</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- 5. TAB: 三、刑事責任分析 -->
+    <div id="tab3" class="tab-content">
+        <div class="card">
+            <div class="card-header">
+                <div class="card-icon" style="background: rgba(192, 57, 43, 0.1); color: var(--wd-danger); border-color: var(--wd-danger);"><i class="fa-solid fa-user-ninja"></i></div>
+                <div class="card-title">借名登記相關刑事責任</div>
+            </div>
+
+            <div class="grid-2">
+                <div class="feature-item" style="background: rgba(192, 57, 43, 0.05); border-color: rgba(192, 57, 43, 0.3);">
+                    <h3 style="color: var(--wd-danger); font-size: 1.5rem; margin-bottom: 12px;"><i class="fa-solid fa-gavel"></i> 刑法第342條 背信罪</h3>
+                    <p>如前所述，出名人未經借名人同意出售所借名的不動產時，實務上雖認為不構成侵占，但仍構成<strong style="color: var(--wd-danger);">刑法第342條之背信罪</strong>。</p>
+                </div>
+
+                <div class="feature-item" style="background: rgba(197, 160, 89, 0.1); border-color: rgba(197, 160, 89, 0.4);">
+                    <h3 style="color: var(--wd-gold-dark); font-size: 1.5rem; margin-bottom: 12px;"><i class="fa-solid fa-stamp"></i> 使公務員登載不實罪</h3>
+                    <p>而另觀察實務上判決，若是由借名人直接移轉予出名人，謄本上之登記原因係登記「買賣」或「贈與」，然實質上並無買賣或贈與之事實，而涉及<strong style="color: var(--wd-gold-dark);">使公務員登載不實面臨刑責</strong>之問題。</p>
+                </div>
+            </div>
+
+            <div class="highlight-box" style="margin-top: 30px; text-align: center; font-size: 1.4rem;">
+                <i class="fa-solid fa-triangle-exclamation" style="color: var(--wd-gold-dark); font-size: 1.8rem; margin-bottom: 8px;"></i><br>
+                因此，從事借名登記行為應審慎為之，更多相關層面及內容歡迎至本局官網地政講堂下載課程回顧。
+            </div>
+        </div>
+    </div>
+</div>
+
+<footer>
+    <div class="container">
+        <p>© 問大師家族辦公室 法律講堂轉化版 | 專屬數位教材</p>
+    </div>
+</footer>
+
+<script>
+    function switchTab(tabId, btn) {
+        document.querySelectorAll('.tab-content').forEach(el => el.classList.remove('active'));
+        document.querySelectorAll('.tab-btn').forEach(el => el.classList.remove('active'));
+        
+        document.getElementById(tabId).classList.add('active');
+        btn.classList.add('active');
+    }
+
+    function copyVerbatim() {
+        const text = document.getElementById('fullText').innerText;
+        navigator.clipboard.writeText(text).then(() => {
+            alert('全文章節文字已成功複製到剪貼簿！');
+        });
+    }
+</script>
+</body>
+</html>
